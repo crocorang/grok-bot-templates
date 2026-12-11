@@ -33,4 +33,4 @@ On the public template page (checked 1 Dec 2026):
 
 ## License
 
-MIT, see `LICENSE`. The copyright line is year-only; set the name you want before you publish.
+MIT, see `LICENSE`.
