@@ -31,6 +31,8 @@ On the public template page (checked 1 Dec 2026):
 - Templates other than the six listed above
 - Private or unpublished bots
 
+Built by [Sennin](https://sennin.me). More crypto tools: [Sennin Terminal](https://terminal.sennin.me).
+
 ## License
 
 MIT, see `LICENSE`.
